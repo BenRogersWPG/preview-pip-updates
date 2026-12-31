@@ -369,24 +369,20 @@ idna==3.22 \
     --hash=sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed \
     --hash=sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4
     # via requests
-patchright==1.64.4 \
-    --hash=sha256:03b61db0b05b539590db076af67ccde4199b10a8c765dcb03a7b5e653147354c \
-    --hash=sha256:0d677dae50f11adf07aa984aa4b40393e647edb91de9ddd2d9f1e32096cefebc \
-    --hash=sha256:55be6d79e9db4f4a886375d14961238ae182ec43d1ef56157a017722f30ea3f7 \
-    --hash=sha256:623eef3f7f889e67b39dc2fee33c83efa8891d3fec41e6a3df1ee59dabc8fe9f \
-    --hash=sha256:91ede516076a12196def89ff89ee7eb30deea4ba074ca136f1022d59e98b0352 \
-    --hash=sha256:93d719dd6a2921b553725611d56d53aee85f7c46d4d6eff220b71b8175ff9534 \
-    --hash=sha256:a580aee16e89ef2552c67e8f388bbaf1b7d31b4b51211a1d4b584302b9feb69f \
-    --hash=sha256:e8656d523df868304ca25b77c2a94f17fe9e582085d46a1e2c2d25469d66f7a9
+patchright==1.66.1 \
+    --hash=sha256:49d1307bd67d567259f2f5a2772ac13d57521ceddd4e801d8667fa3e3c33ddd3 \
+    --hash=sha256:52ce48551930d5fad35cb1ebef6547474f679b1a739414e13de1d58bfb4243cc \
+    --hash=sha256:59b107ac8ef8e27ecbd52e3a592104add765024025ad863ef1f9d9bc2a25ab5f \
+    --hash=sha256:96b18c668bf1d775df8a7cfe174551602c777014d223a30c8d7a21b13ce70b1c \
+    --hash=sha256:a582d32ae30cb8b21595841ae2c71360f75ef735448ed2903d30b330e9a70b83 \
+    --hash=sha256:b391b50e338d5b08eaa7aab63f881f0eab63048b84aaf48092a107592f611d77 \
+    --hash=sha256:e1bc3192eec8b0e7ded2640ef0bfed43b3dbd1fd5553f5da53edb98a28679555 \
+    --hash=sha256:f66fbbc0b96327a939e1fdb21daffd2b871180e3b4816e053a0572ff6ffa73ae
     # via -r requirements-bfg.in
 pycparser==3.12 \
     --hash=sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e \
     --hash=sha256:f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6
     # via cffi
-pyee==13.0.1 \
-    --hash=sha256:0b931f7c14535667ed4c7e0d531716368715e860b988770fc7eb8578d1f67fc8 \
-    --hash=sha256:af2f8fede4171ef667dfded53f96e2ed0d6e6bd7ee3bb46437f77e3b57689228
-    # via patchright
 pygithub==2.11.0 \
     --hash=sha256:0e6889aacd0eafc1dae4bf704bd6fa00710ff3070bf554ba69b6c4ff2c964a89 \
     --hash=sha256:84b8c0d7adcf3097d314f6bd1859621c24f1950199574840705fdb957ad9ca10
@@ -437,7 +433,6 @@ typing-extensions==4.16.0 \
     --hash=sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5
     # via
     #   beautifulsoup4
-    #   pyee
     #   pygithub
 urllib3==2.8.1 \
     --hash=sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435 \
