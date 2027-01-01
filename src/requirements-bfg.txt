@@ -379,9 +379,9 @@ patchright==1.66.1 \
     --hash=sha256:e1bc3192eec8b0e7ded2640ef0bfed43b3dbd1fd5553f5da53edb98a28679555 \
     --hash=sha256:f66fbbc0b96327a939e1fdb21daffd2b871180e3b4816e053a0572ff6ffa73ae
     # via -r requirements-bfg.in
-pycparser==3.12 \
-    --hash=sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e \
-    --hash=sha256:f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6
+pycparser==3.13 \
+    --hash=sha256:45f3f62c019d9db141bffdf06f487b8c9407ba655e03e2718ef4e7f9b53b71d0 \
+    --hash=sha256:6a1b2214c736bc4a3b63775f12e9294dff7ce84665c25aa1110841aeba0515c3
     # via cffi
 pygithub==2.11.0 \
     --hash=sha256:0e6889aacd0eafc1dae4bf704bd6fa00710ff3070bf554ba69b6c4ff2c964a89 \
